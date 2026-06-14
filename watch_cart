@@ -1,0 +1,1 @@
+watch -n 0.5 'cat read_cart.sql | sqlite3 -header --tabs orders.db | tabulate -1 -f fancy_grid -s "\t"'
